@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/Radheyaa07/leetcode/tree/master/0877-stone-game) |
 | [0931-minimum-falling-path-sum](https://github.com/Radheyaa07/leetcode/tree/master/0931-minimum-falling-path-sum) |
 | [0969-pancake-sorting](https://github.com/Radheyaa07/leetcode/tree/master/0969-pancake-sorting) |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/Radheyaa07/leetcode/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Radheyaa07/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Two Pointers
 |  |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/Radheyaa07/leetcode/tree/master/0877-stone-game) |
 | [0931-minimum-falling-path-sum](https://github.com/Radheyaa07/leetcode/tree/master/0931-minimum-falling-path-sum) |
 | [1137-n-th-tribonacci-number](https://github.com/Radheyaa07/leetcode/tree/master/1137-n-th-tribonacci-number) |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/Radheyaa07/leetcode/tree/master/1277-count-square-submatrices-with-all-ones) |
 ## Linked List
 |  |
 | ------- |
@@ -238,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/Radheyaa07/leetcode/tree/master/0063-unique-paths-ii) |
 | [0079-word-search](https://github.com/Radheyaa07/leetcode/tree/master/0079-word-search) |
 | [0931-minimum-falling-path-sum](https://github.com/Radheyaa07/leetcode/tree/master/0931-minimum-falling-path-sum) |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/Radheyaa07/leetcode/tree/master/1277-count-square-submatrices-with-all-ones) |
 ## Enumeration
 |  |
 | ------- |
