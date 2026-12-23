@@ -6,15 +6,17 @@ class Solution {
          int total=0;
          for(int i=0;i<m;i++){
             for(int j=0;j<n;j++){
-                if(matrix[i][j]==1&&i>0&&j>0){
-                    int top=matrix[i-1][j];
-                    int left=matrix[i][j-1];
-                    int diagonal=matrix[i-1][j-1];
-                    matrix[i][j]=1+Math.min(diagonal,Math.min(top,left));
+                if(matrix[i][j]==1){
+                    if(i==0||j==0){
+                        dp[i][j]=1;
+                    }
+                   else{
+                    dp[i][j]=1+Math.min(dp[i-1][j-1],Math.min(dp[i-1][j],dp[i][j-1]));
                 }
-                total+=matrix[i][j];
+                total+=dp[i][j];
             }
          }
-         return total;
     }
+    return total;
+}
 }
